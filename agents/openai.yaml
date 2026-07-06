@@ -1,0 +1,4 @@
+interface:
+  display_name: "project-wiki"
+  short_description: "维护可追溯的项目知识库结构"
+  default_prompt: "使用 $project-wiki 初始化或维护 projectWiki 项目知识库。"
